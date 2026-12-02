@@ -3,27 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Yuhong Zhang · Wearable sensing and human-centered AI</title>
+    <title>Yuhong Zhang · Wearable AI and human sensing · UC San Diego</title>
     <meta
       name="description"
-      content="Yuhong Zhang is a PhD student in Bioengineering at UC San Diego building wearable systems that combine eye tracking, EEG, motion, and audio to model attention and cognition."
+      content="Yuhong Zhang is a Bioengineering PhD student at UC San Diego building wearable AI systems that use eye tracking, EEG, motion and sound to understand attention, stress and cognition."
     />
     <meta property="og:title" content="Yuhong Zhang" />
-    <meta
-      property="og:description"
-      content="PhD student in Bioengineering at UC San Diego. Wearable sensing, eye tracking, EEG, and human-centered AI."
-    />
+    <meta property="og:description" content="Wearable AI, eye tracking, EEG and multimodal sensing. PhD student at UC San Diego." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://yuhongzhang0083.github.io/" />
+    <meta property="og:image" content="https://yuhongzhang0083.github.io/assets/head.png" />
     <link rel="canonical" href="https://yuhongzhang0083.github.io/" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317212B'/%3E%3Cpath d='M4 18 L9 18 L11 9 L14 24 L17 13 L19 18 L28 18' fill='none' stroke='%237C93FF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
-    />
+    <link rel="icon" href="assets/head.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&amp;family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&amp;display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -32,318 +27,467 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-      <div class="header-inner">
-        <a class="brand" href="#top">Yuhong Zhang</a>
-        <button
-          class="nav-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-nav"
-        >
-          Menu
-        </button>
+      <div class="bar">
+        <a class="brand" href="#top"><img src="assets/head.png" alt="" width="32" height="32" />Yuhong Zhang</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
         <nav id="site-nav" class="site-nav" aria-label="Sections">
-          <a href="#research">Research</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
           <a href="#publications">Publications</a>
           <a href="#experience">Experience</a>
-          <a href="#contact">Contact</a>
-          <a class="nav-cv" href="assets/Yuhong_Zhang_CV.pdf">CV (PDF)</a>
+          <a class="nav-cta" href="#contact">Contact</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
+      <!-- HERO -->
       <section id="top" class="hero">
-        <div class="wrap">
-          <h1>Yuhong Zhang</h1>
-          <p class="role">PhD student in Bioengineering, UC San Diego</p>
-          <p class="lede">
-            I build wearable systems that read eye movements, brain activity,
-            motion, and sound, and use them to model attention, stress, and
-            cognition as people go about their day.
-          </p>
-          <div class="hero-links">
-            <a class="btn btn-primary" href="mailto:yuz291@ucsd.edu">Email me</a>
-            <a
-              class="btn"
-              href="https://scholar.google.com/citations?user=Td1hQwoAAAAJ&amp;hl=en"
-              target="_blank"
-              rel="noreferrer"
-              >Google Scholar</a
-            >
-            <a class="btn" href="assets/Yuhong_Zhang_CV.pdf">Download CV</a>
+        <div class="bar hero-grid">
+          <div class="hero-copy">
+            <p class="status"><span class="dot" aria-hidden="true"></span>Open to Summer 2027 research internships</p>
+            <h1>I build wearable AI that understands how people pay attention, feel stress, and think.</h1>
+            <p class="hero-sub">
+              I'm <strong>Yuhong Zhang</strong>, a PhD student in Bioengineering at
+              UC San Diego. I combine eye tracking, EEG, motion and sound from
+              devices people actually wear, and train models that turn those
+              signals into an understanding of the person wearing them.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-light" href="#projects">See my projects</a>
+              <a class="btn btn-ghost" href="mailto:yuz291@ucsd.edu">yuz291@ucsd.edu</a>
+            </div>
           </div>
-        </div>
 
-        <figure class="traces wrap" aria-label="Illustration of four synchronized wearable signals: EEG, gaze, head motion, and audio">
-          <div class="channel" data-channel="eeg">
-            <span class="channel-name">EEG</span>
-            <svg viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" /></svg>
-          </div>
-          <div class="channel" data-channel="gaze">
-            <span class="channel-name">Gaze</span>
-            <svg viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" /></svg>
-          </div>
-          <div class="channel" data-channel="imu">
-            <span class="channel-name">IMU</span>
-            <svg viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" /></svg>
-          </div>
-          <div class="channel" data-channel="audio">
-            <span class="channel-name">Audio</span>
-            <svg viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" /></svg>
-          </div>
-          <figcaption>
-            An illustration of the signals my systems fuse from one wearer.
-            The gaze trace follows the staircase pattern of someone reading three lines of text.
-          </figcaption>
-        </figure>
-      </section>
-
-      <section id="news" class="section">
-        <div class="wrap">
-          <h2>Recent news</h2>
-          <ul class="news">
-            <li>
-              <time datetime="2026-05">May 2026</time>
-              <p>Submitted <strong>GazeField</strong>, a near calibration-free method for gaze estimation on head-mounted devices.</p>
-            </li>
-            <li>
-              <time datetime="2025-04">Apr 2025</time>
-              <p>Presented IMU-enhanced EEG motion artifact removal with fine-tuned large brain models at IEEE NER 2025.</p>
-            </li>
-            <li>
-              <time datetime="2024">2024</time>
-              <p>Gave a lecture presentation at IEEE EMBC on reading embeddings built from LLMs, EEG, and eye tracking.</p>
-            </li>
-            <li>
-              <time datetime="2024-09">Sep 2024</time>
-              <p>Started my PhD in Bioengineering at UC San Diego.</p>
-            </li>
-          </ul>
+          <aside class="hero-card" aria-label="At a glance">
+            <img class="portrait" src="assets/head.png" alt="Portrait of Yuhong Zhang" width="400" height="400" />
+            <dl class="facts">
+              <div><dt>Now</dt><dd>PhD, Bioengineering, UC San Diego</dd></div>
+              <div><dt>Before</dt><dd>MS, ECE, Brown University</dd></div>
+              <div><dt>Output</dt><dd>4 IEEE papers, 2 U.S. patent filings, $50K grant</dd></div>
+              <div><dt>Links</dt>
+                <dd class="fact-links">
+                  <a href="https://scholar.google.com/citations?user=Td1hQwoAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
+                  <a href="assets/Yuhong_Zhang_CV.pdf" target="_blank" rel="noreferrer">CV (PDF)</a>
+                </dd>
+              </div>
+            </dl>
+          </aside>
         </div>
       </section>
 
-      <section id="research" class="section">
-        <div class="wrap">
-          <h2>Research</h2>
-          <p class="section-intro">
-            Each project is tagged with the signals it uses. Most of my work
-            is about getting several of them to agree with each other in real
-            time, on hardware a person can actually wear.
-          </p>
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <div class="bar about-grid">
+          <div class="about-text">
+            <h2>About me</h2>
+            <p>
+              Most AI systems know a lot about text and images and almost
+              nothing about the person using them. I want to change that. My
+              research asks what a wearable device can learn about you from
+              where you look, what your brain is doing, how you move, and what
+              you hear, and how an AI assistant should respond once it knows.
+            </p>
+            <p>
+              At UCSD I work across the full stack: designing sensing hardware,
+              synchronizing messy real-world signals, building deep learning
+              and LLM-based models, and running human studies to test them.
+              My projects range from smart glasses that track attention to a
+              soft stethoscope that separates heart and lung sounds to a
+              clinical platform for predicting falls in Parkinson's disease.
+            </p>
+            <p>
+              Before my PhD I earned an MS in Electrical and Computer
+              Engineering at Brown, where I worked on 3D reconstruction from
+              endoscopic video, spent a summer building MRI segmentation
+              models at Yale School of Medicine, and interned as a data
+              engineer at ByteDance.
+            </p>
+          </div>
 
-          <div class="projects">
-            <article class="project">
-              <h3>GazeField: wearable gaze estimation that barely needs calibration</h3>
-              <ul class="signals" aria-label="Signals used">
-                <li data-channel="gaze">Gaze</li>
-                <li>Egocentric video</li>
-              </ul>
+          <div class="themes">
+            <h3 class="themes-title">What I work on</h3>
+            <div class="theme">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="19" ry="11" /><circle cx="24" cy="24" r="6" class="fill" /></svg>
+              <div>
+                <h4>Eye tracking and egocentric AI</h4>
+                <p>Gaze estimation on smart glasses, and AI agents that see what you see.</p>
+              </div>
+            </div>
+            <div class="theme">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 26 L11 26 L14 16 L19 34 L23 12 L27 30 L31 22 L35 26 L44 26" /></svg>
+              <div>
+                <h4>Brain signals and BCI</h4>
+                <p>EEG decoding, artifact removal, and EEG foundation models.</p>
+              </div>
+            </div>
+            <div class="theme">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="12" width="30" height="24" rx="10" /><circle cx="18" cy="24" r="2.5" class="fill" /><circle cx="24" cy="24" r="2.5" class="fill" /><circle cx="30" cy="24" r="2.5" class="fill" /></svg>
+              <div>
+                <h4>Wearable health sensing</h4>
+                <p>Soft devices and signal pipelines for heart, lung, gait and fall risk.</p>
+              </div>
+            </div>
+            <div class="theme">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="15" cy="24" r="8" /><circle cx="33" cy="24" r="8" /><path d="M23 24 h2" /></svg>
+              <div>
+                <h4>Human–AI interaction</h4>
+                <p>LLM assistants that adapt to a user's cognitive state in real time.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section projects-section">
+        <div class="bar">
+          <div class="section-head">
+            <h2>Projects</h2>
+            <p>Six current projects at UC San Diego, and two from earlier work at Brown and Yale.</p>
+          </div>
+
+          <!-- 1 GazeField -->
+          <article class="project">
+            <figure class="art" aria-hidden="true">
+              <svg viewBox="0 0 400 260">
+                <g class="faint">
+                  <circle cx="300" cy="70" r="3"/><circle cx="340" cy="70" r="3"/><circle cx="260" cy="70" r="3"/>
+                  <circle cx="300" cy="130" r="3"/><circle cx="340" cy="130" r="3"/><circle cx="260" cy="130" r="3"/>
+                  <circle cx="300" cy="190" r="3"/><circle cx="340" cy="190" r="3"/><circle cx="260" cy="190" r="3"/>
+                  <path d="M240 50 L360 210 M360 50 L240 210" class="strike"/>
+                </g>
+                <rect x="44" y="78" width="120" height="88" rx="30" class="line"/><path d="M44 100 L14 92" class="line"/><circle cx="150" cy="92" r="5" class="accent-fill"/>
+                <ellipse cx="100" cy="122" rx="40" ry="26" class="line"/>
+                <circle cx="104" cy="122" r="11" class="accent-fill"/>
+                <circle cx="104" cy="122" r="4" class="ink-fill"/>
+                <path d="M115 122 L298 128" class="ray"/>
+                <circle cx="300" cy="128" r="16" class="target"/>
+                <circle cx="300" cy="128" r="5" class="accent-fill"/>
+              </svg>
+            </figure>
+            <div class="project-body">
+              <p class="kicker">Eye tracking · Submitted 2026</p>
+              <h3>GazeField: gaze tracking that works the moment you put the glasses on</h3>
               <p>
-                Head-mounted eye trackers usually need a calibration routine
-                for every wearer and every session. GazeField estimates gaze
-                with almost none, so devices can work the moment someone puts
-                them on. Manuscript submitted in 2026.
+                Head-mounted eye trackers normally make every wearer stare at a
+                grid of dots before each session. That calibration step is why
+                gaze tracking rarely leaves the lab. GazeField estimates where
+                you are looking with almost no calibration, so a pair of smart
+                glasses can be useful from the first second.
               </p>
-            </article>
+              <ul class="tags"><li>Gaze estimation</li><li>Egocentric video</li><li>Deep learning</li></ul>
+            </div>
+          </article>
 
-            <article class="project">
-              <h3>Multimodal AI glasses for cognitive-state modeling</h3>
-              <ul class="signals" aria-label="Signals used">
-                <li data-channel="eeg">EEG</li>
-                <li data-channel="gaze">Gaze</li>
-                <li data-channel="imu">IMU</li>
-                <li>Egocentric video</li>
-              </ul>
+          <!-- 2 AI glasses -->
+          <article class="project flip">
+            <figure class="art" aria-hidden="true">
+              <svg viewBox="0 0 400 260">
+                <rect x="30" y="40" width="120" height="76" rx="6" class="line"/>
+                <path d="M30 96 l30 -24 l24 18 l20 -14 l46 30" class="line thin"/>
+                <circle cx="100" cy="66" r="6" class="accent-fill"/>
+                <path d="M30 160 q8 -14 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" class="line"/>
+                <path d="M30 210 L52 210 L62 194 L74 222 L86 200 L98 210 L150 210" class="line"/>
+                <path d="M150 78 C200 78 200 140 236 140" class="link"/>
+                <path d="M150 160 C200 160 200 140 236 140" class="link"/>
+                <path d="M150 210 C200 210 200 140 236 140" class="link"/>
+                <circle cx="268" cy="140" r="32" class="accent-ring"/>
+                <path d="M254 140 h28 M268 126 v28" class="line"/>
+                <path d="M300 140 h40" class="link"/>
+                <rect x="340" y="116" width="40" height="48" rx="8" class="line"/>
+                <path d="M350 132 h20 M350 142 h20 M350 152 h12" class="line thin"/>
+              </svg>
+            </figure>
+            <div class="project-body">
+              <p class="kicker">Egocentric AI · Ongoing</p>
+              <h3>Multimodal AI glasses that track attention and stress</h3>
               <p>
-                Using Meta Aria glasses, I fuse egocentric vision, eye
-                tracking, head motion, and physiological signals with LLM
-                agents to track attention, stress, and situational awareness,
-                and to reconstruct the 3D scene the wearer is in.
+                On Meta Aria glasses I fuse what the wearer sees (egocentric
+                RGB-D video), where they look (eye tracking), how they move
+                (IMU) and how their body responds (EEG, ECG). An LLM agent uses
+                this stream to estimate attention, stress and situational
+                awareness, reconstruct the 3D scene, and reason about it with
+                the wearer in real time.
               </p>
-            </article>
+              <ul class="tags"><li>Meta Aria</li><li>Sensor fusion</li><li>LLM agents</li><li>3D reconstruction</li></ul>
+            </div>
+          </article>
 
-            <article class="project">
+          <!-- 3 Reading assistant -->
+          <article class="project">
+            <figure class="art" aria-hidden="true">
+              <svg viewBox="0 0 400 260">
+                <g class="text-lines">
+                  <rect x="40" y="40" width="70" height="10" rx="3"/><rect x="118" y="40" width="44" height="10" rx="3"/><rect x="170" y="40" width="90" height="10" rx="3" class="hl"/><rect x="268" y="40" width="60" height="10" rx="3"/>
+                  <rect x="40" y="74" width="50" height="10" rx="3"/><rect x="98" y="74" width="80" height="10" rx="3"/><rect x="186" y="74" width="56" height="10" rx="3"/><rect x="250" y="74" width="76" height="10" rx="3" class="hl"/>
+                  <rect x="40" y="108" width="96" height="10" rx="3"/><rect x="144" y="108" width="40" height="10" rx="3"/><rect x="192" y="108" width="70" height="10" rx="3"/>
+                </g>
+                <path d="M70 45 L140 45 L215 45 L298 45 L64 79 L136 79 L214 79 L288 79 L88 113 L164 113" class="ray"/>
+                <circle cx="70" cy="45" r="5" class="ink-fill"/><circle cx="140" cy="45" r="5" class="ink-fill"/><circle cx="215" cy="45" r="11" class="accent-fill op"/><circle cx="298" cy="45" r="5" class="ink-fill"/>
+                <circle cx="64" cy="79" r="5" class="ink-fill"/><circle cx="136" cy="79" r="5" class="ink-fill"/><circle cx="214" cy="79" r="5" class="ink-fill"/><circle cx="288" cy="79" r="11" class="accent-fill op"/>
+                <circle cx="88" cy="113" r="5" class="ink-fill"/><circle cx="164" cy="113" r="5" class="ink-fill"/>
+                <path d="M40 190 q6 -18 12 0 t12 0 t12 0 t12 0 q6 -30 12 0 t12 0 t12 0 t12 0 t12 0 q6 -36 12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0 t12 0" class="line"/>
+                <path d="M40 226 h320" class="line thin faint-line"/>
+              </svg>
+            </figure>
+            <div class="project-body">
+              <p class="kicker">Brain–computer interface · TNSRE, EMBC, U.S. patent</p>
               <h3>A reading assistant that responds to your brain and eyes</h3>
-              <ul class="signals" aria-label="Signals used">
-                <li data-channel="eeg">EEG</li>
-                <li data-channel="gaze">Gaze</li>
-              </ul>
               <p>
-                An LLM-powered system that classifies word-level neural state
-                during reading and adapts its support in real time. Built on an
-                IRB-approved study with 30 participants; published in IEEE
-                TNSRE and EMBC, and the basis of a U.S. patent.
+                When you read, your eye fixations and EEG reveal which words
+                matter to you. I used LLMs to label word relevance, then trained
+                models that classify word-level neural states from synchronized
+                EEG and eye tracking in an IRB-approved study with 30
+                participants. The result is an LLM-powered assistant that
+                adapts its help while you read.
               </p>
-            </article>
+              <ul class="tags"><li>EEG</li><li>Eye tracking</li><li>LLMs</li><li>Human study</li></ul>
+              <p class="links"><a href="https://doi.org/10.1109/TNSRE.2024.3435460" target="_blank" rel="noreferrer">TNSRE paper</a><a href="https://arxiv.org/abs/2401.15681" target="_blank" rel="noreferrer">EMBC paper</a></p>
+            </div>
+          </article>
 
-            <article class="project">
-              <h3>Fallmeter: fall-risk analysis in Parkinson’s disease</h3>
-              <ul class="signals" aria-label="Signals used">
-                <li data-channel="eeg">EEG</li>
-                <li data-channel="imu">IMU</li>
-                <li>ECG</li>
-                <li>Video</li>
-              </ul>
+          <!-- 4 Fallmeter -->
+          <article class="project flip">
+            <figure class="art" aria-hidden="true">
+              <svg viewBox="0 0 400 260">
+                <circle cx="110" cy="52" r="16" class="line"/>
+                <path d="M92 44 q18 -22 36 0" class="accent-line"/>
+                <path d="M110 68 L110 140 M110 86 L80 120 M110 86 L140 112 M110 140 L88 196 M110 140 L136 192" class="line"/>
+                <rect x="104" y="110" width="12" height="12" rx="2" class="accent-fill"/>
+                <rect x="82" y="160" width="12" height="12" rx="2" class="accent-fill"/>
+                <rect x="124" y="160" width="12" height="12" rx="2" class="accent-fill"/>
+                <path d="M190 80 h170" class="line thin faint-line"/>
+                <path d="M190 80 q10 -26 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t10 0" class="line"/>
+                <path d="M190 150 h170" class="line thin faint-line"/>
+                <path d="M190 150 l20 -4 l20 6 l20 -6 l20 6 l20 -4 l14 -30 l10 54 l10 -22 l16 0" class="accent-line"/>
+                <path d="M190 210 h40 l6 -18 l6 34 l6 -16 h36 l6 -18 l6 34 l6 -16 h48" class="line"/>
+              </svg>
+            </figure>
+            <div class="project-body">
+              <p class="kicker">Clinical sensing · With UCSD Health · NER 2025</p>
+              <h3>Fallmeter: predicting falls in Parkinson's disease</h3>
               <p>
-                A synchronized platform combining 21-channel dry EEG,
-                multi-angle video, ECG, blood pressure, and IMUs, built with
-                UCSD Health clinicians. Using IMU data to guide a large brain
-                model cut EEG motion artifacts by about 25% compared with ICA.
+                A synchronized platform that records 21-channel dry EEG,
+                multi-angle video, ECG, blood pressure and IMUs while patients
+                walk. Walking ruins EEG with motion artifacts, so I used the IMU
+                signals to guide a fine-tuned large brain model, which removed
+                about 25% more artifact than the standard ICA approach.
               </p>
-            </article>
+              <div class="metric"><strong>~25%</strong><span>less EEG motion artifact than ICA</span></div>
+              <ul class="tags"><li>EEG</li><li>IMU</li><li>Foundation models</li><li>Clinical study</li></ul>
+              <p class="links"><a href="https://arxiv.org/abs/2509.01073" target="_blank" rel="noreferrer">NER paper</a></p>
+            </div>
+          </article>
 
-            <article class="project">
-              <h3>Soft wearable stethoscope with a microphone array</h3>
-              <ul class="signals" aria-label="Signals used">
-                <li data-channel="audio">Audio</li>
-              </ul>
+          <!-- 5 Stethoscope -->
+          <article class="project">
+            <figure class="art" aria-hidden="true">
+              <svg viewBox="0 0 400 260">
+                <path d="M40 240 q0 -60 60 -80 q20 -8 20 -40 M240 240 q0 -60 -60 -80 q-20 -8 -20 -40" class="line"/>
+                <path d="M118 175 q-26 6 -28 52 M162 175 q26 6 28 52" class="line thin faint-line"/>
+                <path d="M146 196 q6 -10 14 -2 q8 -8 14 2 q2 10 -14 22 q-16 -12 -14 -22z" class="accent-fill op"/>
+                <rect x="106" y="178" width="68" height="40" rx="18" class="accent-ring"/>
+                <circle cx="124" cy="198" r="5" class="accent-fill"/><circle cx="140" cy="198" r="5" class="accent-fill"/><circle cx="156" cy="198" r="5" class="accent-fill"/>
+                <path d="M182 198 C220 198 220 100 250 100" class="link"/>
+                <path d="M182 198 C220 198 220 180 250 180" class="link"/>
+                <path d="M254 100 h22 l6 -22 l8 44 l6 -22 h22 l6 -22 l8 44 l6 -22 h22" class="accent-line"/>
+                <path d="M254 180 q15 -26 30 0 t30 0 t30 0 t30 0" class="line"/>
+              </svg>
+            </figure>
+            <div class="project-body">
+              <p class="kicker">Wearable hardware · $50K grant · U.S. patent filing</p>
+              <h3>A soft wearable stethoscope with a microphone array</h3>
               <p>
-                Co-designed the hardware and the full signal pipeline, from
-                source separation and beamforming to sound localization, to
-                pull heart and lung sounds apart. Over 95% classification
-                accuracy in pilot studies, a $50K UCSD Center for Wearable
-                Sensors grant, and a U.S. patent filing.
+                Heart and lung sounds overlap, and a single microphone can't
+                pull them apart. I co-designed a soft, skin-mounted patch with
+                several microphones and built its signal pipeline: ICA source
+                separation, Kalman filtering, beamforming and sound
+                localization, followed by transfer-learning classifiers.
               </p>
-            </article>
+              <div class="metric"><strong>&gt;95%</strong><span>accuracy classifying heart and lung sounds in pilot studies</span></div>
+              <ul class="tags"><li>Hardware</li><li>Beamforming</li><li>Source separation</li><li>Transfer learning</li></ul>
+            </div>
+          </article>
 
-            <article class="project">
-              <h3>Auditory attention detection from EEG and audio</h3>
-              <ul class="signals" aria-label="Signals used">
-                <li data-channel="eeg">EEG</li>
-                <li data-channel="audio">Audio</li>
-              </ul>
+          <!-- 6 Auditory attention -->
+          <article class="project flip">
+            <figure class="art" aria-hidden="true">
+              <svg viewBox="0 0 400 260">
+                <rect x="40" y="60" width="44" height="60" rx="6" class="accent-ring"/>
+                <path d="M96 76 q10 14 0 28 M108 68 q18 22 0 44" class="accent-line"/>
+                <rect x="40" y="150" width="44" height="60" rx="6" class="line"/>
+                <path d="M96 166 q10 14 0 28 M108 158 q18 22 0 44" class="line faint-line"/>
+                <circle cx="280" cy="130" r="48" class="line"/>
+                <path d="M244 104 q36 -40 72 0" class="line"/>
+                <circle cx="252" cy="104" r="4" class="ink-fill"/><circle cx="268" cy="92" r="4" class="ink-fill"/><circle cx="292" cy="92" r="4" class="ink-fill"/><circle cx="308" cy="104" r="4" class="ink-fill"/>
+                <path d="M230 130 L128 90" class="ray"/>
+              </svg>
+            </figure>
+            <div class="project-body">
+              <p class="kicker">Neural decoding · IEEE JBHI</p>
+              <h3>Detecting who you're listening to from your brain</h3>
               <p>
-                Aligning EEG with the sounds a listener hears, using
-                contrastive learning and SincNet, to tell which speaker they
-                are paying attention to.
+                In a room with several speakers, your brain locks on to the one
+                you're paying attention to. I align EEG with each speaker's audio
+                in the frequency domain using contrastive learning and SincNet,
+                then decode which voice the listener is following. This is a
+                building block for hearing aids that know whom to amplify.
               </p>
+              <ul class="tags"><li>EEG</li><li>Audio</li><li>Contrastive learning</li></ul>
+            </div>
+          </article>
+
+          <h3 class="earlier-title">Earlier work</h3>
+          <div class="earlier">
+            <article class="mini">
+              <svg viewBox="0 0 400 180" aria-hidden="true">
+                <path d="M120 40 l140 0 l40 30 l-140 0 z M120 75 l140 0 l40 30 l-140 0 z M120 110 l140 0 l40 30 l-140 0 z" class="line"/>
+                <path d="M190 120 q20 -10 40 0 q10 10 -10 16 q-30 6 -30 -16" class="accent-fill op"/>
+              </svg>
+              <p class="kicker">Yale School of Medicine · 2023</p>
+              <h4>3D prostate MRI segmentation</h4>
+              <p>Vision Transformers for 3D segmentation, registration and cancer feature classification, validated with radiology and urology clinicians. Dice 0.82, IoU 0.78.</p>
+            </article>
+            <article class="mini">
+              <svg viewBox="0 0 400 180" aria-hidden="true">
+                <path d="M60 140 C120 140 150 60 220 80 S320 50 340 40" class="ray"/>
+                <path d="M60 140 l30 -26 l0 40 z M220 80 l30 -24 l0 40 z" class="line"/>
+                <g class="ink-fill"><circle cx="280" cy="120" r="3"/><circle cx="300" cy="130" r="3"/><circle cx="320" cy="112" r="3"/><circle cx="296" cy="104" r="3"/><circle cx="330" cy="140" r="3"/><circle cx="270" cy="140" r="3"/><circle cx="312" cy="150" r="3"/></g>
+              </svg>
+              <p class="kicker">Brown University · 2022–2024</p>
+              <h4>Endoscopic visual odometry</h4>
+              <p>Monocular camera tracking and 3D surface reconstruction for low-texture abdominal video, using RANSAC pose estimation and GPU-accelerated structure from motion.</p>
             </article>
           </div>
-
-          <h3 class="subhead">Earlier work</h3>
-          <ul class="earlier">
-            <li>
-              <strong>3D prostate MRI segmentation</strong> with Vision
-              Transformers at Yale School of Medicine (Dice 0.82), validated with
-              radiology and urology clinicians.
-            </li>
-            <li>
-              <strong>Endoscopic visual odometry and 3D surface reconstruction</strong>
-              at Brown University, using RANSAC-based pose estimation and
-              GPU-accelerated structure from motion.
-            </li>
-          </ul>
         </div>
       </section>
 
+      <!-- PUBLICATIONS -->
       <section id="publications" class="section">
-        <div class="wrap">
-          <h2>Selected publications</h2>
-          <ol class="pubs" reversed>
+        <div class="bar">
+          <div class="section-head">
+            <h2>Publications</h2>
+            <p>Full list on <a href="https://scholar.google.com/citations?user=Td1hQwoAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>.</p>
+          </div>
+          <ol class="pubs">
             <li>
-              <p class="pub-title">IMU-Enhanced EEG Motion Artifact Removal with Fine-Tuned Large Brain Models</p>
-              <p class="pub-meta"><span class="me">Yuhong Zhang</span>, et al. <em>IEEE International Conference on Neural Engineering (NER)</em>, 2025.</p>
+              <span class="venue">NER 2025</span>
+              <div>
+                <p class="pub-title">IMU-Enhanced EEG Motion Artifact Removal with Fine-Tuned Large Brain Models</p>
+                <p class="pub-meta"><b>Y. Zhang</b> et al. IEEE International Conference on Neural Engineering, 2025. <a href="https://arxiv.org/abs/2509.01073" target="_blank" rel="noreferrer">arXiv</a></p>
+              </div>
             </li>
             <li>
-              <p class="pub-title">Integrating Large Language Models, EEG, and Eye-Tracking for Word-Level Neural State Classification</p>
-              <p class="pub-meta"><span class="me">Yuhong Zhang</span>, et al. <em>IEEE Transactions on Neural Systems and Rehabilitation Engineering</em>, 2024.</p>
+              <span class="venue">TNSRE 2024</span>
+              <div>
+                <p class="pub-title">Integrating Large Language Model, EEG, and Eye-Tracking for Word-Level Neural State Classification in Reading Comprehension</p>
+                <p class="pub-meta"><b>Y. Zhang</b> et al. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 32, 2024. <a href="https://doi.org/10.1109/TNSRE.2024.3435460" target="_blank" rel="noreferrer">DOI</a> <a href="https://arxiv.org/abs/2309.15714" target="_blank" rel="noreferrer">arXiv</a></p>
+              </div>
             </li>
             <li>
-              <p class="pub-title">From Word Embedding to Reading Embedding Using Large Language Models, EEG, and Eye-Tracking</p>
-              <p class="pub-meta"><span class="me">Yuhong Zhang</span>, et al. <em>IEEE EMBC</em>, 2024. Lecture presentation.</p>
+              <span class="venue">EMBC 2024</span>
+              <div>
+                <p class="pub-title">From Word Embedding to Reading Embedding Using Large Language Model, EEG and Eye-Tracking</p>
+                <p class="pub-meta"><b>Y. Zhang</b> et al. IEEE Engineering in Medicine and Biology Conference, 2024. Lecture presentation. <a href="https://arxiv.org/abs/2401.15681" target="_blank" rel="noreferrer">arXiv</a></p>
+              </div>
             </li>
             <li>
-              <p class="pub-title">Frequency-Based Alignment of EEG and Audio Signals Using Contrastive Learning and SincNet for Auditory Attention Detection</p>
-              <p class="pub-meta"><span class="me">Yuhong Zhang</span>, et al. <em>IEEE Journal of Biomedical and Health Informatics</em>.</p>
+              <span class="venue">JBHI</span>
+              <div>
+                <p class="pub-title">Frequency-Based Alignment of EEG and Audio Signals Using Contrastive Learning and SincNet for Auditory Attention Detection</p>
+                <p class="pub-meta"><b>Y. Zhang</b> et al. IEEE Journal of Biomedical and Health Informatics.</p>
+              </div>
+            </li>
+            <li>
+              <span class="venue patent">Patent</span>
+              <div>
+                <p class="pub-title">EEG- and Eye-Tracking-Enhanced LLM-Powered Reading Assistive System</p>
+                <p class="pub-meta"><b>Y. Zhang</b> et al. U.S. Patent.</p>
+              </div>
             </li>
           </ol>
-          <h3 class="subhead">Patents</h3>
-          <p class="pub-title">EEG- and Eye-Tracking-Enhanced LLM-Powered Reading Assistive System</p>
-          <p class="pub-meta"><span class="me">Yuhong Zhang</span>, et al. U.S. Patent.</p>
-          <p class="more-link">
-            <a href="https://scholar.google.com/citations?user=Td1hQwoAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Full list on Google Scholar</a>
-          </p>
         </div>
       </section>
 
+      <!-- EXPERIENCE -->
       <section id="experience" class="section">
-        <div class="wrap">
-          <h2>Experience</h2>
-          <ol class="timeline">
-            <li>
-              <span class="when">2024 to now</span>
-              <div>
-                <h3>Graduate Student Researcher, UC San Diego</h3>
-                <p>Multimodal wearable AI: Aria glasses, EEG and IMU fusion, the wearable stethoscope, and Parkinson’s fall-risk work.</p>
-              </div>
-            </li>
-            <li>
-              <span class="when">Summer 2023</span>
-              <div>
-                <h3>Postgraduate Fellow, Yale School of Medicine</h3>
+        <div class="bar exp-grid">
+          <div>
+            <h2>Experience</h2>
+            <ol class="timeline">
+              <li>
+                <span class="when">2024 – now</span>
+                <h3>Graduate Student Researcher</h3>
+                <p class="where">UC San Diego, Bioengineering</p>
+                <p>Wearable multimodal AI on smart glasses, EEG–IMU artifact removal, the wearable stethoscope, and Parkinson's fall-risk sensing with UCSD Health.</p>
+              </li>
+              <li>
+                <span class="when">Summer 2023</span>
+                <h3>Postgraduate Fellow Researcher</h3>
+                <p class="where">Yale School of Medicine, Radiology and Biomedical Imaging</p>
                 <p>Vision Transformers for 3D prostate MRI segmentation and registration with Dr. John Onofrey.</p>
-              </div>
-            </li>
-            <li>
-              <span class="when">2022 to 2024</span>
-              <div>
-                <h3>Research and Teaching Assistant, Brown University</h3>
-                <p>Endoscopic visual odometry research. Taught three engineering courses in signal processing and computational modeling, including as a summer course instructor.</p>
-              </div>
-            </li>
-            <li>
-              <span class="when">Summer 2022</span>
-              <div>
-                <h3>Data Engineer Intern, ByteDance</h3>
-                <p>Built large-scale ETL pipelines and dashboards for monitoring recommendation models, improving feature data consistency by 15%.</p>
-              </div>
-            </li>
-          </ol>
+              </li>
+              <li>
+                <span class="when">2022 – 2024</span>
+                <h3>Research and Teaching Assistant, Summer Instructor</h3>
+                <p class="where">Brown University, School of Engineering</p>
+                <p>Endoscopic visual odometry research. Taught three engineering courses in signal processing and computational modeling.</p>
+              </li>
+              <li>
+                <span class="when">Summer 2022</span>
+                <h3>Data Engineer Intern</h3>
+                <p class="where">ByteDance</p>
+                <p>Large-scale Python ETL pipelines and dashboards for monitoring recommendation models; improved feature data consistency by 15%.</p>
+              </li>
+            </ol>
+          </div>
 
-          <div class="two-col">
-            <div>
-              <h3 class="subhead">Education</h3>
-              <ul class="plain">
-                <li><strong>PhD, Bioengineering</strong>, UC San Diego, 2024 to now</li>
-                <li><strong>MS, Electrical and Computer Engineering</strong>, Brown University, 2024</li>
-                <li><strong>BE, Electrical Engineering</strong>, Nanjing University of Posts and Telecommunications, 2022</li>
-              </ul>
-            </div>
-            <div>
-              <h3 class="subhead">Tools</h3>
-              <p class="tools">Python, PyTorch, TensorFlow, MATLAB, C/C++, CUDA, MONAI, Meta Aria, Git</p>
-            </div>
+          <div class="side">
+            <h3 class="side-title">Education</h3>
+            <ul class="edu">
+              <li><b>PhD, Bioengineering</b><span>UC San Diego · 2024 – now · GPA 4.0</span></li>
+              <li><b>MS, Electrical and Computer Engineering</b><span>Brown University · 2024 · GPA 3.8</span></li>
+              <li><b>BE, Electrical Engineering</b><span>Nanjing Univ. of Posts and Telecom · 2022 · Rank 17/233</span></li>
+            </ul>
+
+            <h3 class="side-title">Skills</h3>
+            <dl class="skills">
+              <dt>Languages</dt><dd>Python, MATLAB, C/C++, CUDA</dd>
+              <dt>ML</dt><dd>PyTorch, TensorFlow, MONAI, LLM agents, contrastive learning</dd>
+              <dt>Signals</dt><dd>EEG, eye tracking, IMU, ECG, audio arrays, RGB-D video</dd>
+              <dt>Methods</dt><dd>ICA, beamforming, Kalman filtering, SfM / SLAM, Vision Transformers</dd>
+            </dl>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="section contact">
-        <div class="wrap">
-          <h2>Get in touch</h2>
-          <p class="lede">
-            I’m looking for research internships and collaborations in wearable
-            AI, eye tracking, and human-centered machine learning. Email is the
-            best way to reach me.
-          </p>
-          <p class="contact-email"><a href="mailto:yuz291@ucsd.edu">yuz291@ucsd.edu</a></p>
-          <ul class="contact-links">
-            <li><a href="https://scholar.google.com/citations?user=Td1hQwoAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a></li>
-            <li><a href="assets/Yuhong_Zhang_CV.pdf">CV (PDF)</a></li>
-            <!-- Add when ready:
-            <li><a href="https://github.com/yuhongzhang0083">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a></li>
-            -->
-          </ul>
-          <p class="location">La Jolla, California</p>
+      <!-- CONTACT -->
+      <section id="contact" class="contact">
+        <div class="bar contact-grid">
+          <div>
+            <h2>Let's talk</h2>
+            <p>
+              I'm looking for a Summer 2027 research internship in wearable AI,
+              eye tracking, multimodal learning or AR/VR. I'm also happy to hear
+              about collaborations. Email reaches me fastest.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="email" href="mailto:yuz291@ucsd.edu">yuz291@ucsd.edu</a>
+            <p class="contact-links">
+              <a href="https://scholar.google.com/citations?user=Td1hQwoAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>
+              <a href="assets/Yuhong_Zhang_CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
+              <!-- <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> -->
+            </p>
+            <p class="place">La Jolla, California</p>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="wrap">
-        <p>© <span id="year">2026</span> Yuhong Zhang</p>
-      </div>
+      <div class="bar">© <span id="year">2026</span> Yuhong Zhang</div>
     </footer>
 
     <script src="script.js"></script>
