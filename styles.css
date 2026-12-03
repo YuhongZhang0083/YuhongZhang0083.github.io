@@ -109,9 +109,9 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.15; letter-spacing: -0.02em; }
 
 .hero h1 {
   margin-top: 1.5rem;
-  font-size: clamp(2.4rem, 6vw, 4.6rem);
-  font-weight: 800; line-height: 1.06; letter-spacing: -0.035em;
-  max-width: 17ch;
+  font-size: clamp(2.1rem, 4.4vw, 3.5rem);
+  font-weight: 800; line-height: 1.08; letter-spacing: -0.03em;
+  max-width: 24ch;
 }
 .hero-sub {
   margin-top: 1.5rem; max-width: 38rem;
@@ -272,7 +272,7 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.15; letter-spacing: -0.02em; }
 .edu li { padding: 0.8rem 0; border-top: 1px solid var(--rule); }
 .edu b { display: block; font-weight: 600; }
 .edu span { color: var(--muted); font-size: 0.93rem; }
-.skills { margin: 0; display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.6rem 1rem; font-size: 0.97rem; }
+.skills { margin: 0; display: grid; grid-template-columns: 8rem 1fr; gap: 0.6rem 1rem; font-size: 0.97rem; }
 .skills dt { color: var(--muted); }
 .skills dd { margin: 0; }
 
